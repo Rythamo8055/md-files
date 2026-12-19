@@ -44,6 +44,15 @@
 - **Typography:** Archivo + Source Code Pro, converted to outlined SVG paths so GitHub renders the exact brand fonts
 - **Banner copy:** official GitHub banner line — *“Open M3 kits, kinetic web systems & shipped apps.”*
 
+### 1-bit Pushpa-CLI
+
+<p align="center">
+  <a href="docs/readme/rythamo-mascot-1bit-animated.svg"><img src="docs/readme/rythamo-mascot-1bit-animated.svg" alt="Animated 1-bit pixel-art Pushpa-CLI mascot — white silhouette with a blinking >_ face on black" width="230"></a>
+</p>
+<p align="center">
+  <sub>Official Pushpa-CLI mascot rebuilt on a <b>96×96 pixel grid</b> as pure 1-bit art — white flower-brace silhouette + black <code>&gt;_</code> CLI face on pure black, with blink, float and twinkling pixel stars.<br>Static cut: <a href="docs/readme/rythamo-mascot-1bit.svg"><code>rythamo-mascot-1bit.svg</code></a> · animated: <a href="docs/readme/rythamo-mascot-1bit-animated.svg"><code>rythamo-mascot-1bit-animated.svg</code></a></sub>
+</p>
+
 ---
 
 ## Featured build · Rythamo Shops
@@ -217,12 +226,15 @@ docs/readme/                   Visual assets for this README
 ├── rythamo-brand-indigo.svg    Animated brand banner — Indigo Main (1600×400)
 ├── rythamo-brand-khadi.svg     Animated brand banner — Khadi Light M3 (1600×400)
 ├── rythamo-brand-system.svg    Brand system: monogram · mascot · palette
+├── rythamo-mascot-1bit.svg     1-bit pixel-art mascot, static (512×512)
+├── rythamo-mascot-1bit-animated.svg  1-bit pixel mascot, animated blink + stars
 ├── flow.svg                    Animated architecture / loop diagram
 ├── demo-join.gif               Customer join demo
 ├── demo-staff.gif              Staff counter demo
 ├── demo-owner.gif              Owner console + settings demo
 ├── pitch-hero.png              Pitch page hero screenshot
 ├── make_rythamo_brand.py       Regenerates the brand banners + brand system board
+├── make_mascot_1bit.py         Regenerates the 1-bit pixel-art mascot SVGs
 └── make_svgs.py                Regenerates flow.svg (and legacy banner variants)
 ```
 
@@ -299,6 +311,7 @@ This file is also a working demo of visuals you can use in a GitHub README. Ever
 |---|---|---|
 | **Theme-aware animated brand SVG** | Top of README | `rythamo-brand-indigo.svg` / `rythamo-brand-khadi.svg` — official outlined lockup + mascot + code glyphs + M3 shapes on the locked Indigo / Khadi / Saffron palette. Switched with `<picture>` + `prefers-color-scheme`. |
 | **Brand system board SVG** | “Brand system” | `rythamo-brand-system.svg` — 05A monogram, animated Pushpa-CLI mascot, 60·30·10 color palette and tagline. |
+| **1-bit pixel-art SVG** | “1-bit Pushpa-CLI” | Official mascot vector rasterised to a 96×96 grid and rebuilt as crisp SVG paths — pure `#FFFFFF` on `#000000`, plus blink/float/twinkling pixel stars. |
 | **GIF screen recordings** | “See it in action” | Recorded with Playwright, compressed with `ffmpeg` palettegen/paletteuse. Each is ~2–3 MB. |
 | **Shields.io badges** | Under the banner | External SVG badges; use `style=for-the-badge` for the blocky look. |
 | **Mermaid diagram** | “How the loop works” | Native GitHub rendering from a ` ```mermaid ` block. |
