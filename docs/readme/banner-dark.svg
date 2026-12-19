@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Rythamo Shops — one loyalty card, every shop">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c120f"/><stop offset="1" stop-color="#2a1712"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb98a" stop-opacity=".65"/><stop offset="1" stop-color="#ffb98a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff8fa3" stop-opacity=".62"/><stop offset="1" stop-color="#ff8fa3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#40231b"/><stop offset="1" stop-color="#180c08"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2a1510" flood-opacity=".22"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#2a1510" flood-opacity=".15"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="300" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <circle cx="1050" cy="60" r="260" fill="url(#glow2)"/>
+    <circle cx="720" cy="270" r="230" fill="url(#glow1)"/>
+    <circle cx="760" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="760" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="784" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="808" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="832" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="856" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="880" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="904" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="928" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="952" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="30" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="54" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="78" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="102" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="126" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="150" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="174" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="198" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="222" r="1.6" fill="#ff93a3" opacity=".14"/><circle cx="976" cy="246" r="1.6" fill="#ff93a3" opacity=".14"/>
+
+    <!-- dashed orbit behind the pass -->
+    <g transform="translate(960,152)">
+      <circle r="162" fill="none" stroke="#ff93a3" stroke-opacity=".22" stroke-width="2" stroke-dasharray="6 10">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle cx="820" cy="54" r="5" fill="#ff93a3" opacity=".7">
+      <animate attributeName="opacity" values=".2;.9;.2" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1146" cy="250" r="7" fill="#ffb98a" opacity=".8">
+      <animate attributeName="opacity" values=".9;.25;.9" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="820" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#ff93a3" opacity=".55">✦</text>
+    <text x="1140" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#ffb98a" opacity=".8">✦</text>
+
+    <!-- copy -->
+    <rect x="64" y="48" width="354" height="30" rx="15" fill="rgba(255,247,236,.09)"/>
+    <circle cx="82" cy="63" r="4" fill="#ff93a3">
+      <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="95" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#ffe3c4">GOOGLE WALLET LOYALTY · NO CUSTOMER APP</text>
+
+    <text x="62" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="57" font-weight="800" letter-spacing="-2.6" fill="#fff7ec">One loyalty card.</text>
+    <text x="62" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-style="italic" font-weight="700" letter-spacing="-1.5" fill="#ff93a3">Every shop.</text>
+    <text x="66" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#c9ab9b">Rythamo Shops — loyalty that lives in the wallet, for every local shop.</text>
+    <g transform="translate(66.0,258)"><rect width="116.0" height="28" rx="14" fill="rgba(255,247,236,.08)"/><text x="12" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">📣</text><text x="32" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3dfd1">Pitch page</text></g><g transform="translate(190.0,258)"><rect width="108.6" height="28" rx="14" fill="rgba(255,247,236,.08)"/><text x="12" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">📲</text><text x="32" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3dfd1">Join flow</text></g><g transform="translate(306.6,258)"><rect width="138.2" height="28" rx="14" fill="rgba(255,247,236,.08)"/><text x="12" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">🧑‍🍳</text><text x="32" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3dfd1">Staff counter</text></g><g transform="translate(452.8,258)"><rect width="138.2" height="28" rx="14" fill="rgba(255,247,236,.08)"/><text x="12" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">📊</text><text x="32" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f3dfd1">Owner console</text></g>
+
+    <!-- wallet pass -->
+    <g transform="rotate(-4 966 152)" filter="url(#shadow)">
+      <rect x="822" y="56" width="292" height="196" rx="25" fill="url(#pass)"/>
+      <g transform="translate(846,78)">
+        <rect width="40" height="40" rx="12" fill="#ffb98a"/>
+        <text x="20" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21">🍰</text>
+        <text x="52" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Your Shop Rewards</text>
+        <text x="52" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#ffffff" opacity=".68">Loyalty card · Google Wallet</text>
+      </g>
+      <text x="846" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-2" fill="#ffffff">120</text>
+      <text x="920" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff" opacity=".72">points</text>
+      <rect x="846" y="178" width="58" height="23" rx="11.5" fill="#ffffff" fill-opacity=".14"/>
+      <text x="875" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff">🏅 Silver</text>
+      <rect x="910" y="178" width="64" height="23" rx="11.5" fill="#ffffff" fill-opacity=".14"/>
+      <text x="942" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff">12 visits</text>
+      <line x1="846" y1="210" x2="1008" y2="210" stroke="#ffffff" stroke-opacity=".26" stroke-dasharray="4 5"/>
+      <text x="846" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" fill="#ffffff" opacity=".64" letter-spacing=".8">NEXT REWARD</text>
+      <text x="846" y="239" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">130 pts → free coffee</text>
+      <rect x="1026" y="190" width="43" height="43" rx="6" fill="#ffffff"/><rect x="1030" y="194" width="5" height="5" fill="#2a1510"/><rect x="1035" y="194" width="5" height="5" fill="#2a1510"/><rect x="1040" y="194" width="5" height="5" fill="#2a1510"/><rect x="1050" y="194" width="5" height="5" fill="#2a1510"/><rect x="1055" y="194" width="5" height="5" fill="#2a1510"/><rect x="1060" y="194" width="5" height="5" fill="#2a1510"/><rect x="1030" y="199" width="5" height="5" fill="#2a1510"/><rect x="1050" y="199" width="5" height="5" fill="#2a1510"/><rect x="1060" y="199" width="5" height="5" fill="#2a1510"/><rect x="1030" y="204" width="5" height="5" fill="#2a1510"/><rect x="1040" y="204" width="5" height="5" fill="#2a1510"/><rect x="1045" y="204" width="5" height="5" fill="#2a1510"/><rect x="1050" y="204" width="5" height="5" fill="#2a1510"/><rect x="1060" y="204" width="5" height="5" fill="#2a1510"/><rect x="1040" y="209" width="5" height="5" fill="#2a1510"/><rect x="1050" y="209" width="5" height="5" fill="#2a1510"/><rect x="1030" y="214" width="5" height="5" fill="#2a1510"/><rect x="1040" y="214" width="5" height="5" fill="#2a1510"/><rect x="1045" y="214" width="5" height="5" fill="#2a1510"/><rect x="1055" y="214" width="5" height="5" fill="#2a1510"/><rect x="1060" y="214" width="5" height="5" fill="#2a1510"/><rect x="1030" y="219" width="5" height="5" fill="#2a1510"/><rect x="1050" y="219" width="5" height="5" fill="#2a1510"/><rect x="1060" y="219" width="5" height="5" fill="#2a1510"/><rect x="1030" y="224" width="5" height="5" fill="#2a1510"/><rect x="1035" y="224" width="5" height="5" fill="#2a1510"/><rect x="1040" y="224" width="5" height="5" fill="#2a1510"/><rect x="1050" y="224" width="5" height="5" fill="#2a1510"/><rect x="1055" y="224" width="5" height="5" fill="#2a1510"/><rect x="1060" y="224" width="5" height="5" fill="#2a1510"/>
+    </g>
+
+    <!-- floating notification card -->
+    <g filter="url(#soft)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="4.6s" repeatCount="indefinite"/>
+        <rect x="936" y="10" width="238" height="62" rx="15" fill="#fff8ee" stroke="#3b261d" stroke-width="1.5"/>
+        <text x="953" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">🔔</text>
+        <text x="977" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="800" letter-spacing=".8" fill="#ff93a3">LOCK-SCREEN OFFER</text>
+        <text x="953" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#3b261d">Surplus brownies out now</text>
+        <text x="953" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#8b6f62">15% off till 6pm · sent to all members</text>
+      </g>
+    </g>
+
+    <!-- floating dashboard chip -->
+    <g filter="url(#soft)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 7; 0 0" dur="5.2s" repeatCount="indefinite"/>
+        <rect x="770" y="244" width="202" height="46" rx="14" fill="#fff8ee" stroke="#3b261d" stroke-width="1.5"/>
+        <text x="785" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">📊</text>
+        <text x="806" y="263" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#3b261d">48 members · 31% repeat</text>
+        <text x="806" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#8b6f62">Owner dashboard · live pulse</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="25" fill="none" stroke="#3b261d" stroke-width="2"/>
+</svg>
