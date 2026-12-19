@@ -1,9 +1,53 @@
-<!-- Edge-to-edge narrow animated cosmic pixel strip (1600x240, SMIL animated) -->
+<!-- Rythamo Studio official brand banner · theme-aware: Indigo Main (dark) / Khadi Light M3 (light) -->
 <p align="center">
-  <img src="docs/readme/cosmic-strip.svg" alt="Pixel-art cosmic banner: a white pixel cat tumbles through a black starry sky past a crescent moon, ringed planet, spiral galaxy, shooting stars and a tiny flying saucer" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/rythamo-brand-indigo.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/readme/rythamo-brand-khadi.svg">
+    <img src="docs/readme/rythamo-brand-indigo.svg" alt="Rythamo Studio — Software & App Engineering" width="100%">
+  </picture>
 </p>
 
-<!-- Shields.io badges -->
+<!-- Brand badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Rythamo%20Studio-Software%20%26%20App%20Engineering-FF9B29?style=for-the-badge&labelColor=2329A8" alt="Rythamo Studio — Software & App Engineering">
+  <img src="https://img.shields.io/badge/GitHub-Rythamo8055-161968?style=for-the-badge&logo=github&logoColor=F2E7E1" alt="GitHub Rythamo8055">
+  <img src="https://img.shields.io/badge/Portfolio-rythamo.qzz.io-2329A8?style=for-the-badge&logo=googlechrome&logoColor=F2E7E1" alt="rythamo.qzz.io">
+</p>
+
+<p align="center">
+  <b>Software in rhythm with your customers.</b><br>
+  <sub>Official Rythamo Studio brand visuals · Indigo Main + Khadi Light M3 · built from the locked brand kit vectors</sub>
+</p>
+
+<p align="center">
+  <a href="#-brand-system"><kbd>🎨 Brand system</kbd></a>
+  &nbsp;
+  <a href="#-see-it-in-action"><kbd>🎬 GIF demos</kbd></a>
+  &nbsp;
+  <a href="#-readme-visual-toolkit"><kbd>🧰 README visual toolkit</kbd></a>
+</p>
+
+> [!NOTE]
+> **Theme-aware banner:** GitHub dark mode loads the **Indigo Main** banner; light mode loads **Khadi Light M3**. Both are animated with SMIL — mascot blink + float, orbiting code-glyph ring, wavy saffron shimmer and drifting code glyph field.
+
+---
+
+## 🎨 Brand system
+
+<p align="center">
+  <img src="docs/readme/rythamo-brand-system.svg" alt="Rythamo Studio brand system — official 05A monogram, Pushpa-CLI mascot, locked Solar Shock palette and tagline" width="100%">
+</p>
+
+- **Locked Solar Shock triad:** `#2329A8` Indigo Night (60%) · `#F2E7E1` Khadi Cotton (30%) · `#FF9B29` Saffron (10%)
+- **Marks:** official 05A `Ry` monogram + Rythamo Studio lockup vectors from `rythamo-brand-kit`
+- **Mascot:** Pushpa-CLI — `Flower × { >_ }`, resting `>_` CLI face, animated in the banner above
+- **Typography:** Archivo + Source Code Pro, converted to outlined SVG paths so GitHub renders the exact brand fonts
+- **Banner copy:** official GitHub banner line — *“Open M3 kits, kinetic web systems & shipped apps.”*
+
+---
+
+## Featured build · Rythamo Shops
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.15-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.15">
   <img src="https://img.shields.io/badge/Flask-3.x-111111?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
@@ -17,14 +61,6 @@
   <b>One loyalty card. Every shop.</b><br>
   A multi-shop Google Wallet loyalty platform for bakeries, cafés and local shops —<br>
   customer passes, counter staff tools, owner console, settings sync and a pitch-to-pilot lead funnel.
-</p>
-
-<p align="center">
-  <a href="#-see-it-in-action"><kbd>🎬 Watch the GIF demos</kbd></a>
-  &nbsp;
-  <a href="#-quick-start"><kbd>🚀 Quick start</kbd></a>
-  &nbsp;
-  <a href="#-readme-visual-toolkit"><kbd>🎨 README visual toolkit</kbd></a>
 </p>
 
 > [!WARNING]
@@ -177,17 +213,17 @@ platform/
 │   └── admin.html         Owner console, analytics + settings modal
 └── static/                Shared CSS, fonts, html5-qrcode
 
-docs/readme/               Visual assets for this README
-├── cosmic-strip.svg       Edge-to-edge animated cosmic pixel banner (1600×240)
-├── banner-light.svg       Animated theme-aware banner variant (light)
-├── banner-dark.svg        Animated theme-aware banner variant (dark)
-├── flow.svg               Animated architecture / loop diagram
-├── demo-join.gif          Customer join demo
-├── demo-staff.gif         Staff counter demo
-├── demo-owner.gif         Owner console + settings demo
-├── pitch-hero.png         Pitch page hero screenshot
-├── make_cosmic.py         Regenerates cosmic-strip.svg (pixel cat + space objects)
-└── make_svgs.py           Regenerates banner-light/dark + flow SVGs
+docs/readme/                   Visual assets for this README
+├── rythamo-brand-indigo.svg    Animated brand banner — Indigo Main (1600×400)
+├── rythamo-brand-khadi.svg     Animated brand banner — Khadi Light M3 (1600×400)
+├── rythamo-brand-system.svg    Brand system: monogram · mascot · palette
+├── flow.svg                    Animated architecture / loop diagram
+├── demo-join.gif               Customer join demo
+├── demo-staff.gif              Staff counter demo
+├── demo-owner.gif              Owner console + settings demo
+├── pitch-hero.png              Pitch page hero screenshot
+├── make_rythamo_brand.py       Regenerates the brand banners + brand system board
+└── make_svgs.py                Regenerates flow.svg (and legacy banner variants)
 ```
 
 ---
@@ -261,10 +297,10 @@ This file is also a working demo of visuals you can use in a GitHub README. Ever
 
 | Visual | Where it appears above | Notes |
 |---|---|---|
-| **Edge-to-edge animated SVG** | Top of README | Narrow 1600×240 black pixel strip — falling pixel cat, twinkling stars, crescent moon, ringed planet, spiral galaxy, comets and a UFO. Pure SMIL animation, no scripts. |
+| **Theme-aware animated brand SVG** | Top of README | `rythamo-brand-indigo.svg` / `rythamo-brand-khadi.svg` — official outlined lockup + mascot + code glyphs + M3 shapes on the locked Indigo / Khadi / Saffron palette. Switched with `<picture>` + `prefers-color-scheme`. |
+| **Brand system board SVG** | “Brand system” | `rythamo-brand-system.svg` — 05A monogram, animated Pushpa-CLI mascot, 60·30·10 color palette and tagline. |
 | **GIF screen recordings** | “See it in action” | Recorded with Playwright, compressed with `ffmpeg` palettegen/paletteuse. Each is ~2–3 MB. |
 | **Shields.io badges** | Under the banner | External SVG badges; use `style=for-the-badge` for the blocky look. |
-| **Theme-aware images** | Optional banner variants | `<picture>` with `prefers-color-scheme: dark/light` sources (`banner-light.svg` / `banner-dark.svg`). |
 | **Mermaid diagram** | “How the loop works” | Native GitHub rendering from a ` ```mermaid ` block. |
 | **Animated flow SVG** | “How the loop works” | `flow.svg` — dashed connectors + moving dots via SMIL; static fallback stays readable. |
 | **GitHub alerts** | Near the top | `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]` blockquote callouts. |
@@ -274,40 +310,28 @@ This file is also a working demo of visuals you can use in a GitHub README. Ever
 | **Task list** | Roadmap | `- [x]` / `- [ ]` checkboxes. |
 | **Code blocks** | Quick start & project map | Fenced code blocks with language hints. |
 
-### 1) Edge-to-edge animated SVG strip
-
-```html
-<p align="center">
-  <img src="docs/readme/cosmic-strip.svg"
-       alt="Pixel-art cosmic banner with a falling cat and stars"
-       width="100%">
-</p>
-```
-
-The top banner is a **1600×240** narrow pixel-art strip scaled to 100% width. The cat is traced from the reference pixel art, then animated falling across the starfield while the stars twinkle, the moon and planet bob, the galaxy rotates, comets shoot by and a tiny UFO hovers. All motion is SMIL (`<animate>`, `<animateTransform>`, `<animateMotion>`), so it animates inside an `<img>` with no scripts. Regenerate it with:
-
-```bash
-python3 docs/readme/make_cosmic.py
-```
-
-### 1b) Theme-aware animated SVG banner (optional variant)
+### 1) Theme-aware animated brand banner
 
 ```html
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-            srcset="docs/readme/banner-dark.svg">
+            srcset="docs/readme/rythamo-brand-indigo.svg">
     <source media="(prefers-color-scheme: light)"
-            srcset="docs/readme/banner-light.svg">
-    <img src="docs/readme/banner-light.svg" alt="Rythamo Shops" width="100%">
+            srcset="docs/readme/rythamo-brand-khadi.svg">
+    <img src="docs/readme/rythamo-brand-indigo.svg"
+         alt="Rythamo Studio — Software & App Engineering"
+         width="100%">
   </picture>
 </p>
 ```
 
-Animations live inside the SVG as SMIL (`<animate>`, `<animateTransform>`, `<animateMotion>`), so they work when the SVG is loaded as an image — no scripts needed. Regenerate both theme-aware banners + the flow diagram with:
+The **1600×400** banner is built from the official Rythamo Studio brand kit vectors: outlined Archivo + Source Code Pro lockup and copy, 05A `Ry` monogram, Pushpa-CLI `Flower × { >_ }` mascot with halo/rim rules, the locked Solar Shock triad (`#2329A8` · `#F2E7E1` · `#FF9B29`), M3 Expressive shapes, code-glyph field and the saffron wave track.
+
+Animations are SMIL (`<animate>`, `<animateTransform>`) plus a tiny CSS cursor blink — mascot blink + float, rotating M3 shapes, orbiting code-glyph ring, moving wave shimmer and drifting background glyphs — so they run inside an `<img>` on GitHub with no scripts. Regenerate the banners and brand system board with:
 
 ```bash
-python3 docs/readme/make_svgs.py
+python3 docs/readme/make_rythamo_brand.py
 ```
 
 ### 2) Embedding a GIF
