@@ -1,10 +1,6 @@
-<!-- Theme-aware animated SVG banner (light + dark) -->
+<!-- Edge-to-edge narrow animated cosmic pixel strip (1600x240, SMIL animated) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/readme/banner-light.svg">
-    <img src="docs/readme/banner-light.svg" alt="Rythamo Shops — One loyalty card. Every shop." width="100%">
-  </picture>
+  <img src="docs/readme/cosmic-strip.svg" alt="Pixel-art cosmic banner: a white pixel cat tumbles through a black starry sky past a crescent moon, ringed planet, spiral galaxy, shooting stars and a tiny flying saucer" width="100%">
 </p>
 
 <!-- Shields.io badges -->
@@ -182,14 +178,16 @@ platform/
 └── static/                Shared CSS, fonts, html5-qrcode
 
 docs/readme/               Visual assets for this README
-├── banner-light.svg       Animated theme-aware banner (light)
-├── banner-dark.svg        Animated theme-aware banner (dark)
+├── cosmic-strip.svg       Edge-to-edge animated cosmic pixel banner (1600×240)
+├── banner-light.svg       Animated theme-aware banner variant (light)
+├── banner-dark.svg        Animated theme-aware banner variant (dark)
 ├── flow.svg               Animated architecture / loop diagram
 ├── demo-join.gif          Customer join demo
 ├── demo-staff.gif         Staff counter demo
 ├── demo-owner.gif         Owner console + settings demo
 ├── pitch-hero.png         Pitch page hero screenshot
-└── make_svgs.py           Regenerates the three animated SVGs
+├── make_cosmic.py         Regenerates cosmic-strip.svg (pixel cat + space objects)
+└── make_svgs.py           Regenerates banner-light/dark + flow SVGs
 ```
 
 ---
@@ -263,10 +261,10 @@ This file is also a working demo of visuals you can use in a GitHub README. Ever
 
 | Visual | Where it appears above | Notes |
 |---|---|---|
-| **Animated SVG banner** | Top of README | Local `banner-light.svg` / `banner-dark.svg` with SMIL animations, switched by `<picture>` + `prefers-color-scheme`. |
+| **Edge-to-edge animated SVG** | Top of README | Narrow 1600×240 black pixel strip — falling pixel cat, twinkling stars, crescent moon, ringed planet, spiral galaxy, comets and a UFO. Pure SMIL animation, no scripts. |
 | **GIF screen recordings** | “See it in action” | Recorded with Playwright, compressed with `ffmpeg` palettegen/paletteuse. Each is ~2–3 MB. |
 | **Shields.io badges** | Under the banner | External SVG badges; use `style=for-the-badge` for the blocky look. |
-| **Theme-aware images** | Banner | `<picture>` with `prefers-color-scheme: dark/light` sources. |
+| **Theme-aware images** | Optional banner variants | `<picture>` with `prefers-color-scheme: dark/light` sources (`banner-light.svg` / `banner-dark.svg`). |
 | **Mermaid diagram** | “How the loop works” | Native GitHub rendering from a ` ```mermaid ` block. |
 | **Animated flow SVG** | “How the loop works” | `flow.svg` — dashed connectors + moving dots via SMIL; static fallback stays readable. |
 | **GitHub alerts** | Near the top | `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]` blockquote callouts. |
@@ -276,7 +274,23 @@ This file is also a working demo of visuals you can use in a GitHub README. Ever
 | **Task list** | Roadmap | `- [x]` / `- [ ]` checkboxes. |
 | **Code blocks** | Quick start & project map | Fenced code blocks with language hints. |
 
-### 1) Theme-aware animated SVG banner
+### 1) Edge-to-edge animated SVG strip
+
+```html
+<p align="center">
+  <img src="docs/readme/cosmic-strip.svg"
+       alt="Pixel-art cosmic banner with a falling cat and stars"
+       width="100%">
+</p>
+```
+
+The top banner is a **1600×240** narrow pixel-art strip scaled to 100% width. The cat is traced from the reference pixel art, then animated falling across the starfield while the stars twinkle, the moon and planet bob, the galaxy rotates, comets shoot by and a tiny UFO hovers. All motion is SMIL (`<animate>`, `<animateTransform>`, `<animateMotion>`), so it animates inside an `<img>` with no scripts. Regenerate it with:
+
+```bash
+python3 docs/readme/make_cosmic.py
+```
+
+### 1b) Theme-aware animated SVG banner (optional variant)
 
 ```html
 <p align="center">
@@ -290,7 +304,7 @@ This file is also a working demo of visuals you can use in a GitHub README. Ever
 </p>
 ```
 
-Animations live inside the SVG as SMIL (`<animate>`, `<animateTransform>`, `<animateMotion>`), so they work when the SVG is loaded as an image — no scripts needed. Regenerate both banners + the flow diagram with:
+Animations live inside the SVG as SMIL (`<animate>`, `<animateTransform>`, `<animateMotion>`), so they work when the SVG is loaded as an image — no scripts needed. Regenerate both theme-aware banners + the flow diagram with:
 
 ```bash
 python3 docs/readme/make_svgs.py
